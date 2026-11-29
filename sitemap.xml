@@ -29,6 +29,14 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/pbnu-dorong-wakaf-produktif-pesantren-berpeluang-jadi-penggerak-ekonomi-umat</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-siapkan-beasiswa-rp3-juta-per-semester-bagi-150-ribu-guru-belum-s1</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/kemenag-siapkan-standar-nasional-pengasuhan-pesantren-ramah-anak</loc>
     <priority>0.6</priority>
   </url>
@@ -646,6 +654,14 @@
   </url>
   <url>
     <loc>https://infopesantren.online/tokoh/mengenal-perjalanan-hidup-imam-al-ghazali</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/pesantren/pondok-pesantren-ilmu-al-quran-ciomas</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/pesantren/pondok-pesantren-al-husainiyah-bogor</loc>
     <priority>0.6</priority>
   </url>
   <url>
