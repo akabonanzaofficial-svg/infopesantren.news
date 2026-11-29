@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/pbnu-dorong-wakaf-produktif-pesantren-berpeluang-jadi-penggerak-ekonomi-umat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T02:59:00.000Z</news:publication_date>
+      <news:title>PBNU Dorong Wakaf Produktif, Pesantren Berpeluang Jadi Penggerak Ekonomi Umat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-siapkan-beasiswa-rp3-juta-per-semester-bagi-150-ribu-guru-belum-s1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T02:51:00.000Z</news:publication_date>
+      <news:title>Kemenag Siapkan Beasiswa Rp3 Juta per Semester bagi 150 Ribu Guru Belum S1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/kemenag-siapkan-standar-nasional-pengasuhan-pesantren-ramah-anak</loc>
     <news:news>
       <news:publication>
@@ -9,39 +31,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T13:04:00.000Z</news:publication_date>
       <news:title>Kemenag Siapkan Standar Nasional Pengasuhan Pesantren Ramah Anak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/menag-minta-majelis-masyayikh-perketat-tata-kelola-dan-sanad-keilmuan-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T12:59:00.000Z</news:publication_date>
-      <news:title>Menag Minta Majelis Masyayikh Perketat Tata Kelola dan Sanad Keilmuan Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/menko-pmk-ajak-pemda-berikan-anggaran-untuk-pesantren-perkuat-peran-dalam-pembangunan-daerah</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T08:47:00.000Z</news:publication_date>
-      <news:title>Menko PMK Ajak Pemda Berikan Anggaran Untuk Pesantren, Perkuat Peran dalam Pembangunan Daerah</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/enam-kepala-daerah-raih-pesantren-award-2026-kemenag-apresiasi-dukungan-untuk-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T08:44:00.000Z</news:publication_date>
-      <news:title>Enam Kepala Daerah Raih Pesantren Award 2026, Kemenag Apresiasi Dukungan untuk Pesantren</news:title>
     </news:news>
   </url>
 </urlset>
