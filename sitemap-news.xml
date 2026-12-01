@@ -1,25 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://infopesantren.online/berita/pbnu-dorong-wakaf-produktif-pesantren-berpeluang-jadi-penggerak-ekonomi-umat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T02:59:00.000Z</news:publication_date>
-      <news:title>PBNU Dorong Wakaf Produktif, Pesantren Berpeluang Jadi Penggerak Ekonomi Umat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kemenag-siapkan-beasiswa-rp3-juta-per-semester-bagi-150-ribu-guru-belum-s1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T02:51:00.000Z</news:publication_date>
-      <news:title>Kemenag Siapkan Beasiswa Rp3 Juta per Semester bagi 150 Ribu Guru Belum S1</news:title>
-    </news:news>
-  </url>
 </urlset>
