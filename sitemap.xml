@@ -29,6 +29,18 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/jawa-timur-diusulkan-jadi-provinsi-percontohan-integrasi-data-pesantren</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/dana-abadi-pesantren-difokuskan-untuk-penguatan-layanan-implementasi-ditargetkan-mulai-2027</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-bahas-pemanfaatan-hasil-dana-abadi-pesantren-rp350-miliar-per-tahun</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/pbnu-dorong-wakaf-produktif-pesantren-berpeluang-jadi-penggerak-ekonomi-umat</loc>
     <priority>0.6</priority>
   </url>
@@ -654,6 +666,10 @@
   </url>
   <url>
     <loc>https://infopesantren.online/tokoh/mengenal-perjalanan-hidup-imam-al-ghazali</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/pesantren/profil-pesantren-tahfidzul-qur-an-miftahul-falah</loc>
     <priority>0.6</priority>
   </url>
   <url>
