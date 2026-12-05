@@ -133,34 +133,42 @@
       let DATA_CACHE = null;
       let DATA_PROMISE = null;
 
-      async function getData() {
-        if (DATA_CACHE) return DATA_CACHE;
-        if (DATA_PROMISE) return DATA_PROMISE;
-        DATA_PROMISE = (async () => {
-          try {
-            const res = await fetch('/data.json', { cache: 'no-store' });
-            if (!res.ok) throw new Error('HTTP ' + res.status);
-            const json = await res.json();
-            DATA_CACHE = { 
-              meta: json.meta || {}, 
-              berita: json.berita || [], 
-              program: json.program || [], 
-              khazanah: json.khazanah || [], 
-              tokoh: json.tokoh || [],
-              pesantren: json.pesantren || [],
-              agenda: json.agenda || [],
-              ads: json.ads || []
-            };
-            return DATA_CACHE;
-          } catch (err) {
-            console.warn('[getData] fallback ke data embedded:', err.message);
-            DATA_CACHE = DATA_FALLBACK;
-            return DATA_CACHE;
-          }
-        })();
-        return DATA_PROMISE;
-      }
-
+              async function getData() {
+          if (DATA_CACHE) return DATA_CACHE;
+          if (DATA_PROMISE) return DATA_PROMISE;
+          DATA_PROMISE = (async () => {
+            try {
+              // Mengambil data langsung dari Cloudflare D1 via Worker API
+              const res = await fetch('https://infopesantren-api.akabonanza-official.workers.dev/api/content', { cache: 'no-store' });
+              if (!res.ok) throw new Error('HTTP ' + res.status);
+              
+              const json = await res.json();
+              
+              if (!json.success || !json.data || !json.data.data) {
+                throw new Error('Format API tidak sesuai');
+              }
+              
+              const d = json.data.data;
+              
+              DATA_CACHE = { 
+                meta: d.meta || {}, 
+                berita: d.berita || [], 
+                program: d.program || [], 
+                khazanah: d.khazanah || [], 
+                tokoh: d.tokoh || [],
+                pesantren: d.pesantren || [],
+                agenda: d.agenda || [],
+                ads: d.ads || []
+              };
+              return DATA_CACHE;
+            } catch (err) {
+              console.warn('[getData] Gagal mengambil dari API, fallback ke data embedded:', err.message);
+              DATA_CACHE = DATA_FALLBACK;
+              return DATA_CACHE;
+            }
+          })();
+          return DATA_PROMISE;
+        }
       function formatTanggal(iso, opts = {}) {
         if (!iso) return '-';
         try { return new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', ...opts }); } catch { return '-'; }
