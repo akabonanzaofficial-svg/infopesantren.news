@@ -30,7 +30,7 @@
     <div id="root"></div>
 
     <script>
-      const { useState, useEffect, useRef } = React;
+      const { useState, useEffect, useRef, useMemo } = React;
       const API_URL = 'https://infopesantren-api.akabonanza-official.workers.dev';
 
       // --- CACHE MANAGER ---
@@ -78,8 +78,8 @@
         { id: 'mobile-sticky', label: 'Mobile Sticky (HP)', size: '320x50 px atau 320x100 px' }
       ];
 
+      // PERBAIKAN 1: Ikon tidak lagi memicu scan seluruh halaman setiap saat
       function Icon({ name, className = 'w-5 h-5' }) {
-        useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, [name]);
         return React.createElement('i', { 'data-lucide': name, className });
       }
 
@@ -227,6 +227,7 @@
         
         const quillRef = useRef(null);
         const quillInstance = useRef(null);
+        const saveTimeoutRef = useRef(null);
 
         // DRAFT: Ambil draf
         useEffect(() => {
@@ -243,11 +244,15 @@
           }
         }, [isEdit]);
 
-        // DRAFT: Simpan otomatis
+        // PERBAIKAN 2: Debounce (menunda) proses simpan draf agar tidak menghambat ketikan
         useEffect(() => {
           if (!isEdit && formData.title) {
-            localStorage.setItem('draft_artikel', JSON.stringify(formData));
+            if (saveTimeoutRef.current) clearTimeout(saveTimeoutRef.current);
+            saveTimeoutRef.current = setTimeout(() => {
+              localStorage.setItem('draft_artikel', JSON.stringify(formData));
+            }, 1000); // Hanya simpan jika Anda berhenti mengetik selama 1 detik
           }
+          return () => { if (saveTimeoutRef.current) clearTimeout(saveTimeoutRef.current); };
         }, [formData, isEdit]);
 
         // INISIALISASI QUILL
@@ -283,7 +288,6 @@
               }
             });
 
-            // Set konten setelah inisialisasi
             if (initialData && (initialData.content || initialData.description)) {
               setTimeout(() => {
                 if (quillInstance.current) {
@@ -294,7 +298,7 @@
             
             setTimeout(() => setIsEditorReady(true), 100);
           }
-        }, []); // Hanya jalan sekali saat mount
+        }, []); 
 
         const handleChange = (e) => {
           const { name, value, type, checked } = e.target;
@@ -459,13 +463,10 @@
             ),
             React.createElement('div', null,
               React.createElement('label', { className: 'block text-sm font-medium mb-2' }, 'Isi Lengkap / Profil'),
-              
-              // PERBAIKAN DI SINI: Quill container tetap dirender, loading hanya muncul di atasnya
               React.createElement('div', { className: 'bg-white rounded-lg border border-gray-300 overflow-hidden w-full relative', style: { minHeight: '250px' } },
                 !isEditorReady && React.createElement('div', { className: 'absolute inset-0 flex items-center justify-center bg-white z-10 text-gray-500 font-medium text-sm' }, 'Memuat Editor...'),
                 React.createElement('div', { ref: quillRef, className: 'text-base', style: { display: isEditorReady ? 'block' : 'none' } })
               ),
-              
               uploading && React.createElement('p', { className: 'text-xs text-brand-600 mt-1 animate-pulse' }, 'Sedang mengunggah gambar...')
             ),
             React.createElement('div', { className: 'border p-4 rounded-lg bg-gray-50' },
@@ -763,8 +764,9 @@
         const [view, setView] = useState('list'); 
         const [activeSection, setActiveSection] = useState('berita');
         const [editData, setEditData] = useState(null);
-        const [articles, setArticles] = useState([]);
-        const [submissions, setSubmissions] = useState([]); 
+        
+        // PERBAIKAN 3: Simpan seluruh data di memori (allData), bukan membaca ulang cache setiap pindah menu
+        const [allData, setAllData] = useState(null);
         const [loading, setLoading] = useState(true);
         const [previewSub, setPreviewSub] = useState(null);
 
@@ -777,30 +779,37 @@
         const fetchData = async (forceRefresh = false) => {
           setLoading(true);
           try {
-            let d;
-
-            const cached = getCache();
-            if (cached && !forceRefresh) {
-              d = cached;
-            } else {
-              const res = await fetch(`${API_URL}/api/content`);
-              const json = await res.json();
-              if (json.success && json.data && json.data.data) {
-                d = json.data.data;
-                setCache(d);
+            let d = allData;
+            if (!d || forceRefresh) {
+              const cached = getCache();
+              if (cached && !forceRefresh) {
+                d = cached;
               } else {
-                throw new Error('Format data dari API tidak sesuai');
+                const res = await fetch(`${API_URL}/api/content`);
+                const json = await res.json();
+                if (json.success && json.data && json.data.data) {
+                  d = json.data.data;
+                  setCache(d);
+                } else {
+                  throw new Error('Format data dari API tidak sesuai');
+                }
               }
+              setAllData(d);
             }
-
-            const sectionData = d[activeSection] || [];
-            const formatted = sectionData.map(x => ({...x, _section: activeSection}));
-            formatted.sort((a, b) => new Date(b.published_at || b.date_start || 0) - new Date(a.published_at || a.date_start || 0));
-            
-            setArticles(formatted);
-            setSubmissions(d.submissions || []);
           } catch (err) { console.error(err); alert('Gagal mengambil data: ' + err.message); } finally { setLoading(false); }
         };
+
+        // Panggil fetchData hanya saat pertama kali load
+        useEffect(() => { fetchData(); }, []);
+
+        // Filter artikel secara instan ketika activeSection berubah (tanpa fetch ulang)
+        const articles = useMemo(() => {
+          if (!allData || !allData[activeSection]) return [];
+          const formatted = allData[activeSection].map(x => ({...x, _section: activeSection}));
+          return formatted.sort((a, b) => new Date(b.published_at || b.date_start || 0) - new Date(a.published_at || a.date_start || 0));
+        }, [allData, activeSection]);
+
+        const submissions = allData?.submissions || [];
 
         const fetchStats = async (days) => {
           setStatsLoading(true);
@@ -812,8 +821,6 @@
           } catch (err) { alert(err.message); } finally { setStatsLoading(false); }
         };
 
-        useEffect(() => { fetchData(); }, [activeSection]);
-
         const handleDelete = async (id, section) => {
           if (!confirm('Yakin ingin menghapus artikel ini?')) return;
           try {
@@ -822,6 +829,7 @@
             if (json.success) { 
               alert('Artikel dihapus'); 
               clearCache();
+              setAllData(null); // Reset state agar fetch data terbaru
               fetchData(true);
             } else { alert('Gagal: ' + json.error); }
           } catch (err) { alert(err.message); }
@@ -839,6 +847,7 @@
             if (json.success) { 
               alert('Berhasil!'); 
               clearCache(); 
+              setAllData(null);
               fetchData(true); 
             } else { alert(json.error); }
           } catch (err) { alert(err.message); }
@@ -857,6 +866,14 @@
           if (!isoString) return '-';
           return new Date(isoString).toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
         };
+
+        // Render ulang ikon Lucide secara global setiap kali tampilan berubah
+        useEffect(() => {
+          if (window.lucide) {
+            const timer = setTimeout(() => window.lucide.createIcons(), 50);
+            return () => clearTimeout(timer);
+          }
+        });
 
         return React.createElement('div', { className: 'flex min-h-screen pb-16 md:pb-0 w-full overflow-x-hidden' },
           
