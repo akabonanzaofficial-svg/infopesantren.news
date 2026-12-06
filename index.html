@@ -611,10 +611,13 @@ function AdBanner({ position, ads, layout = 'horizontal', className = '' }) {
         const featured = data.berita.filter((b) => b.featured).slice(0, 7);
         const latestBerita = data.berita.filter((b) => !b.featured).slice(0, 6);
         const trending = [...data.berita].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 5);
-        const featuredProgram = data.program.filter((p) => p.featured).slice(0, 3);
+        const featuredProgram = [
+        ...data.program.filter((p) => p.featured),
+        ...data.program.filter((p) => !p.featured)
+        ].slice(0, 3);
         const featuredTokoh = data.tokoh.filter((t) => t.featured).slice(0, 4);
         const upcomingAgenda = [...data.agenda].filter((a) => a.status === 'akan-datang').slice(0, 3);
-        const latestKhazanah = data.khazanah.slice(0, 3);
+        const latestKhazanah = data.khazanah.slice(0, 5);
         const featuredPesantren = data.pesantren.filter((p) => p.featured).slice(0, 4);
 
         useEffect(() => {
@@ -661,7 +664,7 @@ function AdBanner({ position, ads, layout = 'horizontal', className = '' }) {
               ),
               featuredProgram.length > 0 && React.createElement('div', null,
                 React.createElement(SectionTitle, { icon: 'graduation-cap', title: 'Program Unggulan', action: React.createElement('a', { href: '/program', onClick: (e) => { e.preventDefault(); navigate('/program'); }, className: 'text-xs font-semibold text-brand-700 hover:text-brand-800' }, 'Lihat Semua →') }),
-                React.createElement('div', { className: 'grid grid-cols-1 md:grid-cols-2 gap-6' },
+                                React.createElement('div', { className: 'grid grid-cols-1 md:grid-cols-3 gap-6' },
                   featuredProgram.map((p) => React.createElement(ProgramCard, { key: p.id, item: p, onClick: () => navigate('/program/' + p.slug) }))
                 )
               )
@@ -680,13 +683,10 @@ function AdBanner({ position, ads, layout = 'horizontal', className = '' }) {
                   upcomingAgenda.map((a) => React.createElement(AgendaCard, { key: a.id, item: a, onClick: () => navigate('/agenda/' + a.slug) }))
                 )
               ),
-              latestKhazanah.length > 0 && React.createElement('div', null,
+                latestKhazanah.length > 0 && React.createElement('div', null,
                 React.createElement(SectionTitle, { icon: 'book-marked', title: 'Khazanah' }),
-                React.createElement('div', { className: 'bg-gradient-to-br from-brand-50 to-gold-50 rounded-xl border border-brand-100 p-4 space-y-3' },
-                  latestKhazanah.map((k) => React.createElement('div', { key: k.id, onClick: () => navigate('/khazanah/' + k.slug), className: 'cursor-pointer group border-b border-brand-100 last:border-0 pb-3 last:pb-0' },
-                    React.createElement('h4', { className: 'text-sm font-semibold text-gray-800 group-hover:text-brand-700 line-clamp-2' }, k.title),
-                    React.createElement('p', { className: 'text-[11px] text-gray-500 mt-1' }, k.author || 'Redaksi')
-                  ))
+                React.createElement('div', { className: 'bg-white rounded-xl border border-gray-100 p-2 shadow-sm' },
+                  latestKhazanah.map((k) => React.createElement(BeritaCard, { key: k.id, item: k, variant: 'compact', onClick: () => navigate('/khazanah/' + k.slug) }))
                 )
               )
             )
