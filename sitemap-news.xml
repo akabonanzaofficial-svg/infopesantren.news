@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/pesantren-istiqomah-al-amin-gelar-ngaji-tani-hadirkan-edukasi-pertanian-peternakan-dan-perikanan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T04:14:00.000Z</news:publication_date>
+      <news:title>Pesantren Istiqomah Al Amin Gelar Ngaji Tani, Hadirkan Edukasi Pertanian, Peternakan, dan Perikanan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/kemenag-siapkan-rp350-miliar-dana-abadi-pesantren-untuk-beasiswa-hingga-kewirausahaan-santri</loc>
     <news:news>
       <news:publication>
@@ -31,39 +42,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T02:06:00.000Z</news:publication_date>
       <news:title>SEP dan KISEKI Piloting Pelatihan Bahasa Jepang di Pesantren Cirebon, Bogor, dan Garut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-dan-kopergi-siapkan-ekosistem-bisnis-travel-umrah-untuk-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:13:00.000Z</news:publication_date>
-      <news:title>SEP dan KOPERGI Siapkan Ekosistem Bisnis Travel Umrah untuk Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/perkuat-fasilitas-pesantren-sep-inisiasi-program-pembiayaan-sanitasi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:36:00.000Z</news:publication_date>
-      <news:title>Perkuat Fasilitas Pesantren, SEP Inisiasi Program Pembiayaan Sanitasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/akses-air-bersih-pesantren-jadi-perhatian-sep-bangun-sinergi-dengan-water-org-dan-kspps-dmu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:25:00.000Z</news:publication_date>
-      <news:title>Akses Air Bersih Pesantren Jadi Perhatian, SEP Bangun Sinergi dengan Water.org dan KSPPS DMU</news:title>
     </news:news>
   </url>
 </urlset>
