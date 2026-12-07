@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/pimpin-duta-santri-nasional-2026-2028-fajar-amali-prioritaskan-program-berkelanjutan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:05:00.000Z</news:publication_date>
+      <news:title>Pimpin Duta Santri Nasional 2026–2028, Fajar Amali Prioritaskan Program Berkelanjutan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/santri-harus-kuasai-teknologi-menag-dorong-pesantren-ambil-peran-di-era-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T02:43:00.000Z</news:publication_date>
+      <news:title>Santri Harus Kuasai Teknologi, Menag Dorong Pesantren Ambil Peran di Era AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/pesantren-istiqomah-al-amin-gelar-ngaji-tani-hadirkan-edukasi-pertanian-peternakan-dan-perikanan</loc>
     <news:news>
       <news:publication>
@@ -9,39 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T04:14:00.000Z</news:publication_date>
       <news:title>Pesantren Istiqomah Al Amin Gelar Ngaji Tani, Hadirkan Edukasi Pertanian, Peternakan, dan Perikanan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kemenag-siapkan-rp350-miliar-dana-abadi-pesantren-untuk-beasiswa-hingga-kewirausahaan-santri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T01:30:00.000Z</news:publication_date>
-      <news:title>Kemenag Siapkan Rp350 Miliar Dana Abadi Pesantren untuk Beasiswa hingga Kewirausahaan Santri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/bidik-peluang-kerja-jepang-sep-siapkan-pelatihan-bahasa-bagi-komunitas-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T02:16:00.000Z</news:publication_date>
-      <news:title>Bidik Peluang Kerja Jepang SEP Siapkan Pelatihan Bahasa bagi Komunitas Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-dan-kiseki-piloting-pelatihan-bahasa-jepang-di-pesantren-cirebon-bogor-dan-garut</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T02:06:00.000Z</news:publication_date>
-      <news:title>SEP dan KISEKI Piloting Pelatihan Bahasa Jepang di Pesantren Cirebon, Bogor, dan Garut</news:title>
     </news:news>
   </url>
 </urlset>
