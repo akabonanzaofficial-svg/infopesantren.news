@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/bmt-dana-insani-komitmen-perkuat-ekonomi-pesantren-di-gunungkidul</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:23:00.000Z</news:publication_date>
+      <news:title>BMT Dana Insani Komitmen Perkuat Ekonomi Pesantren di Gunungkidul</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/sep-gelar-pelatihan-manajemen-keuangan-pesantren-di-gunungkidul-dorong-tata-kelola-yang-profesional</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:12:00.000Z</news:publication_date>
+      <news:title>SEP Gelar Pelatihan Manajemen Keuangan Pesantren di Gunungkidul, Dorong Tata Kelola yang Profesional</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/ponpes-modern-al-fath-klaten-jadi-tuan-rumah-halaqoh-bisnis-pesantren-gus-miqdad-soroti-pentingnya-kemandirian-ekonomi</loc>
     <news:news>
       <news:publication>
@@ -31,72 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T01:54:00.000Z</news:publication_date>
       <news:title>Indonesia dan Qatar Jajaki Kerja Sama Keagamaan, Pendidikan Islam hingga Ekonomi Umat Jadi Fokus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kemenag-siapkan-beasiswa-kedokteran-bagi-santri-dan-program-1-000-doktor-ma-had-aly</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:50:00.000Z</news:publication_date>
-      <news:title>Kemenag Siapkan Beasiswa Kedokteran bagi Santri dan Program 1.000 Doktor Ma’had Aly</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/rmi-pcnu-klaten-inisiasi-pembentukan-koperasi-dan-unit-usaha-bersama-untuk-kemandirian-ekonomi-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:01:00.000Z</news:publication_date>
-      <news:title>RMI PCNU Klaten Inisiasi Pembentukan Koperasi dan Unit Usaha Bersama untuk Kemandirian Ekonomi Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/gus-yusron-ajak-pesantren-kompak-bangun-kekuatan-ekonomi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:49:00.000Z</news:publication_date>
-      <news:title>Gus Yusron Ajak Pesantren Kompak Bangun Kekuatan Ekonomi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/ketua-sep-ajak-pesantren-di-klaten-bangun-kemandirian-ekonomi-melalui-kolaborasi-lintas-sektor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:31:00.000Z</news:publication_date>
-      <news:title>Ketua SEP Ajak Pesantren di Klaten Bangun Kemandirian Ekonomi melalui Kolaborasi Lintas Sektor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/mahasiswa-sibermu-dan-sep-kolaborasi-gelar-halaqoh-bisnis-pesantren-di-klaten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:20:00.000Z</news:publication_date>
-      <news:title>Mahasiswa Sibermu dan SEP Kolaborasi Gelar Halaqoh Bisnis Pesantren di Klaten</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/halaqoh-bisnis-pesantren-di-klaten-wujudkan-pesantren-berdaya-dan-umat-sejahtera-di-era-digital</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:10:00.000Z</news:publication_date>
-      <news:title>Halaqoh Bisnis Pesantren di Klaten: Wujudkan Pesantren Berdaya dan Umat Sejahtera di Era Digital</news:title>
     </news:news>
   </url>
 </urlset>
