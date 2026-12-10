@@ -29,6 +29,14 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/bmt-dana-insani-komitmen-perkuat-ekonomi-pesantren-di-gunungkidul</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/sep-gelar-pelatihan-manajemen-keuangan-pesantren-di-gunungkidul-dorong-tata-kelola-yang-profesional</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/ponpes-modern-al-fath-klaten-jadi-tuan-rumah-halaqoh-bisnis-pesantren-gus-miqdad-soroti-pentingnya-kemandirian-ekonomi</loc>
     <priority>0.6</priority>
   </url>
