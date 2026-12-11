@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/sep-dan-bmt-permata-asesmen-pesantren-di-mojokerto-dorong-akses-air-bersih-dan-sanitasi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:45:00.000Z</news:publication_date>
+      <news:title>SEP dan BMT Permata Asesmen Pesantren di Mojokerto, Dorong Akses Air Bersih dan Sanitasi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/komisi-viii-setujui-usulan-tambahan-anggaran-ditjen-pesantren-rp3-606-triliun-untuk-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:24:00.000Z</news:publication_date>
+      <news:title>Komisi VIII Setujui Usulan Tambahan Anggaran Ditjen Pesantren Rp3,606 Triliun untuk 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/sep-dan-water-org-perluas-kolaborasi-dorong-akses-air-bersih-dan-sanitasi-pesantren</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:22:00.000Z</news:publication_date>
+      <news:title>SEP dan Water.org Perluas Kolaborasi, Dorong Akses Air Bersih dan Sanitasi Pesantren</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/sep-gandeng-bmt-permata-perluas-akses-air-bersih-dan-sanitasi-pesantren-di-mojokerto</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:48:00.000Z</news:publication_date>
+      <news:title>SEP Gandeng BMT Permata, Perluas Akses Air Bersih dan Sanitasi Pesantren di Mojokerto</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/bmt-dana-insani-komitmen-perkuat-ekonomi-pesantren-di-gunungkidul</loc>
     <news:news>
       <news:publication>
@@ -20,39 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:12:00.000Z</news:publication_date>
       <news:title>SEP Gelar Pelatihan Manajemen Keuangan Pesantren di Gunungkidul, Dorong Tata Kelola yang Profesional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/ponpes-modern-al-fath-klaten-jadi-tuan-rumah-halaqoh-bisnis-pesantren-gus-miqdad-soroti-pentingnya-kemandirian-ekonomi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:23:00.000Z</news:publication_date>
-      <news:title>Ponpes Modern Al Fath Klaten Jadi Tuan Rumah Halaqoh Bisnis Pesantren, Gus Miqdad Soroti Pentingnya Kemandirian Ekonomi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/bank-jateng-syariah-siap-dukung-kemandirian-ekonomi-pesantren-tawarkan-pembiayaan-sanitasi-dan-usaha</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00.000Z</news:publication_date>
-      <news:title>Bank Jateng Syariah Siap Dukung Kemandirian Ekonomi Pesantren, Tawarkan Pembiayaan Sanitasi dan Usaha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/indonesia-dan-qatar-jajaki-kerja-sama-keagamaan-pendidikan-islam-hingga-ekonomi-umat-jadi-fokus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:54:00.000Z</news:publication_date>
-      <news:title>Indonesia dan Qatar Jajaki Kerja Sama Keagamaan, Pendidikan Islam hingga Ekonomi Umat Jadi Fokus</news:title>
     </news:news>
   </url>
 </urlset>
