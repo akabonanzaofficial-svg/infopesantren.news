@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/danone-aqua-dan-sep-perkuat-fondasi-ekonomi-pesantren-melalui-pelatihan-tata-kelola-keuangan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:31:00.000Z</news:publication_date>
+      <news:title>Danone-AQUA dan SEP Perkuat Fondasi Ekonomi Pesantren melalui Pelatihan Tata Kelola Keuangan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/rakernas-i-ditjen-pesantren-bahas-prioritas-2027-kesejahteraan-ustaz-hingga-kesehatan-santri-jadi-fokus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:08:00.000Z</news:publication_date>
+      <news:title>Rakernas I Ditjen Pesantren Bahas Prioritas 2027, Kesejahteraan Ustaz hingga Kesehatan Santri Jadi Fokus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/sep-dan-bmt-permata-asesmen-pesantren-di-mojokerto-dorong-akses-air-bersih-dan-sanitasi</loc>
     <news:news>
       <news:publication>
@@ -42,28 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:48:00.000Z</news:publication_date>
       <news:title>SEP Gandeng BMT Permata, Perluas Akses Air Bersih dan Sanitasi Pesantren di Mojokerto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/bmt-dana-insani-komitmen-perkuat-ekonomi-pesantren-di-gunungkidul</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:23:00.000Z</news:publication_date>
-      <news:title>BMT Dana Insani Komitmen Perkuat Ekonomi Pesantren di Gunungkidul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-gelar-pelatihan-manajemen-keuangan-pesantren-di-gunungkidul-dorong-tata-kelola-yang-profesional</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:12:00.000Z</news:publication_date>
-      <news:title>SEP Gelar Pelatihan Manajemen Keuangan Pesantren di Gunungkidul, Dorong Tata Kelola yang Profesional</news:title>
     </news:news>
   </url>
 </urlset>
