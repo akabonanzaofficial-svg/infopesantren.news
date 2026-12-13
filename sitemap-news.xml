@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/ditjen-pesantren-jadi-kontributor-terbesar-kemenag-raih-predikat-baik-anugerah-kpai-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:48:00.000Z</news:publication_date>
+      <news:title>Ditjen Pesantren Jadi Kontributor Terbesar, Kemenag Raih Predikat Baik Anugerah KPAI 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/presiden-minta-guru-ngaji-diperhatikan-kemenag-siapkan-bantuan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:45:00.000Z</news:publication_date>
+      <news:title>Presiden Minta Guru Ngaji Diperhatikan, Kemenag Siapkan Bantuan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-susun-peta-jalan-ekonomi-syariah-dorong-pesantren-melek-keuangan-digital</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:41:00.000Z</news:publication_date>
+      <news:title>Kemenag Susun Peta Jalan Ekonomi Syariah, Dorong Pesantren Melek Keuangan Digital</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/danone-aqua-dan-sep-perkuat-fondasi-ekonomi-pesantren-melalui-pelatihan-tata-kelola-keuangan</loc>
     <news:news>
       <news:publication>
@@ -20,50 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T03:08:00.000Z</news:publication_date>
       <news:title>Rakernas I Ditjen Pesantren Bahas Prioritas 2027, Kesejahteraan Ustaz hingga Kesehatan Santri Jadi Fokus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-dan-bmt-permata-asesmen-pesantren-di-mojokerto-dorong-akses-air-bersih-dan-sanitasi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:45:00.000Z</news:publication_date>
-      <news:title>SEP dan BMT Permata Asesmen Pesantren di Mojokerto, Dorong Akses Air Bersih dan Sanitasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/komisi-viii-setujui-usulan-tambahan-anggaran-ditjen-pesantren-rp3-606-triliun-untuk-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:24:00.000Z</news:publication_date>
-      <news:title>Komisi VIII Setujui Usulan Tambahan Anggaran Ditjen Pesantren Rp3,606 Triliun untuk 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-dan-water-org-perluas-kolaborasi-dorong-akses-air-bersih-dan-sanitasi-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:22:00.000Z</news:publication_date>
-      <news:title>SEP dan Water.org Perluas Kolaborasi, Dorong Akses Air Bersih dan Sanitasi Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-gandeng-bmt-permata-perluas-akses-air-bersih-dan-sanitasi-pesantren-di-mojokerto</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:48:00.000Z</news:publication_date>
-      <news:title>SEP Gandeng BMT Permata, Perluas Akses Air Bersih dan Sanitasi Pesantren di Mojokerto</news:title>
     </news:news>
   </url>
 </urlset>
