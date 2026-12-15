@@ -1,36 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://infopesantren.online/berita/ditjen-pesantren-jadi-kontributor-terbesar-kemenag-raih-predikat-baik-anugerah-kpai-2026</loc>
+    <loc>https://infopesantren.online/berita/pabrik-aqua-klaten-sambut-baik-kerja-sama-dengan-komunitas-pesantren</loc>
     <news:news>
       <news:publication>
         <news:name>InfoPesantren.online</news:name>
         <news:language>id</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T11:48:00.000Z</news:publication_date>
-      <news:title>Ditjen Pesantren Jadi Kontributor Terbesar, Kemenag Raih Predikat Baik Anugerah KPAI 2026</news:title>
+      <news:publication_date>2026-12-14T10:50:00.000Z</news:publication_date>
+      <news:title>Pabrik AQUA Klaten Sambut Baik Kerja Sama dengan Komunitas Pesantren</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://infopesantren.online/berita/presiden-minta-guru-ngaji-diperhatikan-kemenag-siapkan-bantuan</loc>
+    <loc>https://infopesantren.online/berita/sep-dan-rmi-klaten-ajak-pesantren-belajar-manajemen-industri-di-pabrik-aqua</loc>
     <news:news>
       <news:publication>
         <news:name>InfoPesantren.online</news:name>
         <news:language>id</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T11:45:00.000Z</news:publication_date>
-      <news:title>Presiden Minta Guru Ngaji Diperhatikan, Kemenag Siapkan Bantuan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kemenag-susun-peta-jalan-ekonomi-syariah-dorong-pesantren-melek-keuangan-digital</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:41:00.000Z</news:publication_date>
-      <news:title>Kemenag Susun Peta Jalan Ekonomi Syariah, Dorong Pesantren Melek Keuangan Digital</news:title>
+      <news:publication_date>2026-12-14T04:03:00.000Z</news:publication_date>
+      <news:title>SEP dan RMI Klaten Ajak Pesantren Belajar Manajemen Industri di Pabrik AQUA</news:title>
     </news:news>
   </url>
 </urlset>
