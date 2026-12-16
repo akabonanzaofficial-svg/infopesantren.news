@@ -29,6 +29,14 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/kemenag-cairkan-rp96-94-miliar-bos-pesantren-jangkau-350-ribu-santri</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-perkuat-ekosistem-pesantren-sehat-6-2-juta-santri-jadi-perhatian-pemerintah</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/pabrik-aqua-klaten-sambut-baik-kerja-sama-dengan-komunitas-pesantren</loc>
     <priority>0.6</priority>
   </url>
