@@ -29,6 +29,14 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/empat-pilar-gerakan-islam-ibadah-tarbiyah-dakwah-dan-muamalah</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/anak-akan-masuk-pesantren-ini-10-persiapan-penting-agar-siap-menjadi-santri</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/12-466-santri-ikuti-imtihan-wathani-1448-h-ujian-digelar-berbasis-komputer</loc>
     <priority>0.6</priority>
   </url>
