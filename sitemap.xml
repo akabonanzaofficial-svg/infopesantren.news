@@ -29,6 +29,14 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://infopesantren.online/berita/delapan-terobosan-kemenag-dalam-100-hari-ditjen-pesantren-dari-perlindungan-santri-hingga-dana-abadi</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kpk-dorong-madrasah-dan-pesantren-jadi-penggerak-budaya-antikorupsi</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/empat-pilar-gerakan-islam-ibadah-tarbiyah-dakwah-dan-muamalah</loc>
     <priority>0.6</priority>
   </url>
@@ -782,6 +790,10 @@
   </url>
   <url>
     <loc>https://infopesantren.online/program/pendaftaran-ppg-daljab-guru-madrasah-2026-dibuka-hingga-27-oktober-ini-syarat-dan-cara-daftarnya</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/khazanah/refleksi-metakognitif-atas-bayan-al-qur-an-dalam-pemikiran-ibnu-asyur</loc>
     <priority>0.6</priority>
   </url>
   <url>
