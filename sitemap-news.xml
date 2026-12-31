@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://infopesantren.online/berita/jawa-tengah-siapkan-pesantren-mualaf-perkuat-pembinaan-dan-kemandirian-ekonomi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:04:00.000Z</news:publication_date>
+      <news:title>Jawa Tengah Siapkan Pesantren Mualaf, Perkuat Pembinaan dan Kemandirian Ekonomi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://infopesantren.online/berita/kemenag-siapkan-skema-ppg-bagi-ustaz-dan-ustazah-pesantren-sasar-1-000-peserta-pada-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>InfoPesantren.online</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:59:00.000Z</news:publication_date>
+      <news:title>Kemenag Siapkan Skema PPG bagi Ustaz dan Ustazah Pesantren, Sasar 1.000 Peserta pada 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://infopesantren.online/berita/registrasi-simtren-jadi-syarat-akses-beasiswa-dana-abadi-pesantren</loc>
     <news:news>
       <news:publication>
@@ -9,72 +31,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T04:43:00.000Z</news:publication_date>
       <news:title>Registrasi Simtren Jadi Syarat Akses Beasiswa Dana Abadi Pesantren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-jaringan-2-900-madrasah-diniyah-fkdt-garut-punya-potensi-ekonomi-besar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:32:00.000Z</news:publication_date>
-      <news:title>SEP: Jaringan 2.900 Madrasah Diniyah FKDT Garut Punya Potensi Ekonomi Besar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/sep-dan-fkdt-garut-siapkan-kolaborasi-pengembangan-ekonomi-madrasah</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:25:00.000Z</news:publication_date>
-      <news:title>SEP dan FKDT Garut Siapkan Kolaborasi Pengembangan Ekonomi Madrasah</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/yayasan-indonesia-berkah-revitalisasi-organisasi-siapkan-tiga-pilar-program-untuk-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:08:00.000Z</news:publication_date>
-      <news:title>Yayasan Indonesia Berkah Revitalisasi Organisasi, Siapkan Tiga Pilar Program untuk 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kopergi-dan-gnppi-jalin-kerja-sama-buka-akses-umrah-dan-peluang-bisnis-bagi-anggota</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:56:00.000Z</news:publication_date>
-      <news:title>KOPERGI dan GNPPI Jalin Kerja Sama, Buka Akses Umrah dan Peluang Bisnis bagi Anggota</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/kh-afif-ma-shum-wafat-ulama-sepuh-nu-gresik-yang-tetap-hadir-di-konfercab-dalam-kondisi-sakit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:47:00.000Z</news:publication_date>
-      <news:title>KH Afif Ma’shum Wafat, Ulama Sepuh NU Gresik yang Tetap Hadir di Konfercab dalam Kondisi Sakit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://infopesantren.online/berita/dukung-reintegrasi-eks-jamaah-islamiyah-kemenag-usulkan-empat-program-pesantren</loc>
-    <news:news>
-      <news:publication>
-        <news:name>InfoPesantren.online</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:45:00.000Z</news:publication_date>
-      <news:title>Dukung Reintegrasi Eks Jamaah Islamiyah, Kemenag Usulkan Empat Program Pesantren</news:title>
     </news:news>
   </url>
 </urlset>
